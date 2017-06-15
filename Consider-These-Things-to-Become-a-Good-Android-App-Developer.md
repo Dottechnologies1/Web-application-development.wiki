@@ -6,13 +6,11 @@ Android is a great platform that allows developers to build all sorts of applica
 
 Be it novice, or experienced, every developer wishes to develop an app that is the best in all aspects, including quality, functionality, and utility. If you're one of them, who take **[Android app development](http://dottechnologies.net/android-app)** seriously, you should make sure of the following things.
 
-
-![Android App Development](http://www.mayurwebtech.com/pageimage/1755_26android-application.jpg)
-
-
 **Learn Fundamentals to Enhance Your Skills**
 
 It's important to know SQL basics to develop a robust and functional Android app. To become a good developer, you should keep yourself updated with the latest trends, tools, and technologies. Try your hands on them to understand them completely. To learn the fundamentals, you can refer to trusted online tutorials, forums, and blogs. 
+
+![Android App Development](http://www.mayurwebtech.com/pageimage/1755_26android-application.jpg)
 
 **Strategy Matters**
 
