@@ -4,7 +4,7 @@ There is no wonder that Android, an OS (Operating System) by Google is becoming 
 
 Android is a great platform that allows developers to build all sorts of applications, ranging from business to entertainment to travel to fitness and so on. This mobile platform is, in fact, offering a lucrative opportunity for Android app developers to enrich their development skills with a wide range of apps of all different categories.
 
-Be it novice, or experienced, every developer wishes to develop an app that is the best in all aspects, including quality, functionality, and utility. If you're one of them, who take Android app development seriously, you should make sure of the following things.
+Be it novice, or experienced, every developer wishes to develop an app that is the best in all aspects, including quality, functionality, and utility. If you're one of them, who take **[Android app development](http://dottechnologies.net/android-app)** seriously, you should make sure of the following things.
 
 ![Android App Development](http://www.mayurwebtech.com/pageimage/1755_26android-application.jpg)
 
