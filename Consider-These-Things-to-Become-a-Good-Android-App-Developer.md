@@ -6,7 +6,9 @@ Android is a great platform that allows developers to build all sorts of applica
 
 Be it novice, or experienced, every developer wishes to develop an app that is the best in all aspects, including quality, functionality, and utility. If you're one of them, who take **[Android app development](http://dottechnologies.net/android-app)** seriously, you should make sure of the following things.
 
+
 ![Android App Development](http://www.mayurwebtech.com/pageimage/1755_26android-application.jpg)
+
 
 **Learn Fundamentals to Enhance Your Skills**
 
